@@ -1,9 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.CSTL364.Recallizer",
-        "sha256_cert_fingerprints": ["8D:63:90:A1:2D:DD:C4:17:B7:3A:AF:78:C6:DF:0D:D2:03:1E:44:34:7A:17:89:54:59:35:0D:F0:7C:96:35:49"]
-      }
-    }]
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.CSTL364.Recallizer",
+      "sha256_cert_fingerprints": [
+        "8D:63:90:A1:2D:DD:C4:17:B7:3A:AF:78:C6:DF:0D:D2:03:1E:44:34:7A:17:89:54:59:35:0D:F0:7C:96:35:49"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.cstl364.twa",
+      "sha256_cert_fingerprints": [
+        "BF:49:BE:BD:FA:3C:F2:A4:91:3F:D8:13:E4:5E:07:81:CC:63:80:08:9E:D2:27:50:D9:0E:8A:70:B1:72:C9:49"
+      ]
+    }
+  }
+]
